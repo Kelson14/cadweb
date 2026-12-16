@@ -32,10 +32,10 @@
                 <a href="{% url 'editar_categoria' item.id %}" class="btn btn-warning">Alterar</a>
 
                 <form method="post" action="{% url 'remover_categoria' item.id %}" style="display:inline;">
-                {% csrf_token %}
-                <button type="submit" class="btn btn-danger"
-                onclick="return confirm('Tem certeza que deseja remover este registro?');">Excluir</button>
-        </form>
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger"
+        onclick="return confirm('Tem certeza que deseja remover este registro?');">Excluir</button>
+</form>
             </td>
         </tr>
         {% endfor %}
